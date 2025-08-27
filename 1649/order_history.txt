@@ -1,0 +1,4 @@
+Order#1 | tri | 2025-08-26T18:17:02.891955200
+ Items: [Harry Potter x1 (3.0 USD)]
+ Total: 3.0 USD
+----------------------
